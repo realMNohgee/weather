@@ -1,4 +1,5 @@
 # weather
+![CI](https://github.com/realMNohgee/weather/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 Terminal weather from wttr.in. Get current conditions and multi-day forecasts with ANSI-colored output. Temperature color coding makes it easy to read at a glance. Zero dependencies, pure Python stdlib.
 
